@@ -1,5 +1,24 @@
 [Back](./index.md)
 
+11/29
+- politics
+  - LA 5.0 mag earthquake
+  - war
+    - ukr war widening
+    - meloni warns zelenski
+      - fighting near libya
+    - kyiv plans new assault
+    - nuke threat rising
+    - iran used starlink in attacks
+  - china downturn hurting foreign businesses
+- biz
+  - (crypto) WLFI - world liberty financial drops 50%, 90% drawdown since sep 2025
+    - crypto currently in extreme fear zone
+  - gta6 causing console shortages, 1B sales,
+    - ps5 emulator project on github 58K stars
+- culture
+ - artists quitting fb and ig over fears ai will steal work
+
 11/27
 - biz
   - more nvidia dirt

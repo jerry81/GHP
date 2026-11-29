@@ -934,6 +934,27 @@ H  - stay away from margin
     - no dividend
     - 60% up on year but not at target yet
 
+- david lin and clem chambers
+  - nasdaq - 20% down - 5% away from crash
+    - crash causes "systemic damage"
+    - gov pulled back on "lever"
+    - so much downside potential - could go down 50%
+  - fork in a road
+    - reflate - print money
+      - higher inflation
+      - economic boomb
+      - economic growth
+    - don't do anything and let things happen
+      - don't print money
+      - continue going down
+      - perish
+      - lever refers to printing press
+      - if increase interest rates, must print money to make more money available
+    - clem thinks they printed money yesterday
+    - clem: stakes higher because of AI
+      - companies borrowing to fund data centers b/c AI will keep them competitive
+      - forced to borrow
+    -
 
   ## til
 
