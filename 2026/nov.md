@@ -12,6 +12,25 @@
     - iran leveraged starlink to attack USA, military bases
   - italy porn star run at rome mayorship - ilona staller
   - la EQ epicenter - manhattan beach
+  - ICE leveraging flock cams
+- biz
+  - trump made 43 nvidia trades
+    - sold after spy warning
+    - 16.7M total
+    - white house: trump doesn't manage own portfoloio
+  - more mericans exposed to stock market than ever
+- culture
+  - beach boy mike love dead 85
+- tech
+  - telnet deprecated on windows
+  - latest cyberattacks hit us air force, cia, fbi, dept agri, nsa
+    - uk pension and benefit systems forced offline
+    - sap attacked
+    - dept of treasury federal crimes enforcement network
+    - 1password
+  - ai enthusiast replaces linux with 24KB assembly os that boots in 74 ms
+    - run LLMs 54% faster
+
 
 11/29
 - politics
