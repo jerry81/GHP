@@ -1,5 +1,18 @@
 [Back](./index.md)
 
+11/30
+- politics
+  - war
+    - uk base targeted by drone swarm
+      - iran
+      - us defends w counter-drone tech
+      - suffolk
+      - RAF: royal air force
+      - northeast of london
+    - iran leveraged starlink to attack USA, military bases
+  - italy porn star run at rome mayorship - ilona staller
+  - la EQ epicenter - manhattan beach
+
 11/29
 - politics
   - LA 5.0 mag earthquake
