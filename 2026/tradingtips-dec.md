@@ -1,0 +1,64 @@
+# 12/1
+- dividend talks
+  - INTC
+    - D
+  - NKE
+    - 4.4 yield
+    - 30x forward earnings
+    - growth down for year
+    - recovery could take time
+    - china business bad
+    - sales downtrending
+    - overvalued
+    - C
+  - PEP
+    - not much upside
+    - even for the year
+    - B
+    - maybe hold for dividend
+  - CAT
+    - record backlog
+    - risk is data centers not being built
+    - high b to a
+  - NVO - novo nordisk - danish company (ozempic)
+    - B
+  - NFLX
+    - currently close to lows
+    - engagement issues
+    - B to A
+  - CVS
+    - up 4% ytd
+    - B
+  - INTU
+    - credit karma growth way down
+    - 2% yield
+    - B borderline a
+  - AXP
+    - 291 trough
+    - A (buy)
+  - BKNG
+    - 12 fp/e
+    - share counts dropped
+    - risk - ai taking business
+    - would buy 150-155
+
+- kevin
+  - the micron problem
+    - micron eps may go negative later on
+      - memory stocks will have more overbuild than storage
+    - vs seagate not as drastic negatives
+  - mkt pricing in too many hikes?
+  - AI credit risk is equity risk
+  - junk bonds rising but defaults not rising yet
+  - watched anthropic as a predictor for economy - didn't fall below 77 - good sign
+  - mike wilson picks: add cyclical stocks - thinks correction complete
+    - seagate
+    - tsm
+    - broadcom
+    - asml
+    - lrcx
+    - leows
+  - axios report - token usage done
+    - kevin thinks competition
+
+- marketbeat
