@@ -954,7 +954,81 @@ H  - stay away from margin
     - clem: stakes higher because of AI
       - companies borrowing to fund data centers b/c AI will keep them competitive
       - forced to borrow
-    -
+
+  ## 11/30
+
+  - dividend talks - 5 of 10 stocks to buy
+    - where to put new money?
+    - tom lee
+      - vix hit 40 1.5 wks ago
+      - indicates low
+      - 15+ returns next few months
+      - s&p 17.4 p/e right now
+    - 2018 - low came on christmas eve
+    - ANT
+      - what's embedded in cost
+      - quarterly revenue jumped up
+      - claude already making money
+      - B tier
+    - DELL
+      - sells servers to data centers
+      - revenues way up
+      - A
+      - watch upcoming revenues
+      - worries about years after next
+    - UBER
+      - CEO bought at around 70 (now 60+)
+      - focused on self-driving
+      - A
+    - CRM, salesforce
+      - revenue up 34% earnings gorwth
+      - A tier
+    - COST
+      - 2B in subscriptions revenue
+      - paying 40+ FPE
+      - overalued
+      - dividend yield actually small
+      - C
+    - JPM
+      - return on equity continuously high
+      - shares outstanding decreased
+      - 2% dividend yield
+      - B tier
+    - SPGI
+      - was a strong strong buy at 52 wk lows
+      - B
+      - overvalued
+    - SE - sea limited
+      - A tier
+      - shopee
+    - SOFI
+      - 1B deposits to 51B
+      - membership up too
+      - sales and market spending pace increased
+      - still hesitating
+      - B
+    - NU (nubank) customers around mx brazil
+      - places this first
+      - increasing revnue while not increasing spending
+      - A
+
+- jeremy lefebvre
+  - something needs to happen in order to break the upper resistance
+  - "fake rallies" keep happening and we end up at lower lows
+  - lots of profits taken jan-jul
+  - downtrend in 2nd half of year created toxic dynamic
+
+- joseph hogue
+  - thinks bubble already popped
+  - looks at AIQ selloffs
+  - s&p p/e again at 17
+  - build out some healthcare, industrials, and materials to balance portfolio
+  - 15 AI stocks he'd buy
+    - crwd buyout of zscaler
+    - okta and rbrk earnings reports coming still
+    - firewalls growing slower
+    - revenue growth good but profitability lagging
+    - S (sentinel 1) very cheap but not profitable yet
 
   ## til
 
