@@ -62,3 +62,28 @@
     - kevin thinks competition
 
 - marketbeat
+  - stocks oversold
+  - jensen hearing this week may move market
+  - why memory rebound?
+    - demand still there
+    - shortage will linger
+    - extended supercycle in memory
+  - MU 3x forward earnings
+  - ANT - rally
+    - news about delaying model release - derisk
+  - BE rally
+    - chosen for spacex tx
+  - redcat - drones up huge RCAT
+    - no particular news
+    - probably just oversold
+    - todo: short interest
+    - drones all down
+- jeremy - warning
+  - tax loss harvesting again
+- fin tek - smart money
+  - burry
+    - bought meli, adbe, jd, byd
+  - buffett
+    - stockpiled cash
+    - keep buying back berkshire
+    - bought lenar (homes)
