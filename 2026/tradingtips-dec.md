@@ -87,3 +87,103 @@
     - stockpiled cash
     - keep buying back berkshire
     - bought lenar (homes)
+
+# 12/2
+- schwab network
+  - charles moon identifies W double bottom pattern "for the win"
+    - looks at NBIS, CRWV as drivers of the run
+    - picks sk hynix SKHY - bottleneck play was earlier in the year, now market is more selective
+      - seeks sk hynix upside
+      - runner to 150 before next wednesday
+  - charles moon on nvdia
+      - watch jensen testimony
+      - thought when jh left, was going to 100, now he's back thinks will go to 200
+      - 13.3B sales to china, unknowingly - bad news
+      - stock fighting and holding
+      - may buy 159 or lower
+      - 150 stop loss
+      - bullish narrative at play - nvdia will be part of it
+      - calls - fairly cheap premium - strike 165
+      - "nail and bail"
+      - breakthru - 175+
+      - nvda POC 186
+    - sndk
+      - 5 days - flat
+      - charles - wall str cherry picking (more selective)
+        - likes it for a fade/short
+        - split killed narrative for retail trader
+        - similar to SMCI after split
+        - "hedge" play
+- market beat - 5 stocks to buy w thomas hughes
+  - disconnect from reality - market must come back
+  - priced as if "business will disappear"
+  - too focused on "debt, fear, spending"
+  - market will "roar back"
+  - wary of reinflating and going even higher
+  - cash flow improving in s&p - monetization - ramp back into positive cash flows & profitability
+  1.  NVDA - valuation play
+    - 15x current earnings, 65% discount based on history
+    - far future - robotics
+    - thursday - jensen public hearing
+    - thinks 120s dip was the low
+    - another worry - too big, nowhere to grow, slowdown will come
+      - slowdown priced in
+  2.  ORCL
+    - poster child for spending fearas
+    - backlog strong, will cover debt
+    - forcast of reversion to positive cash flow
+    - bearish view: concentration of clients and debt
+      - despite strong earnings, still dropped
+      - bull counter: hyperscalers are the client, and top 4 comprise 75+%
+  3.  ALAB - astera labs
+    - optics
+    - sees it running from 223 to 440s
+    - down in 18% not as much as nvdia/oracle
+    - ytd up 38% though
+    - profitability coming
+    - bridget thinks these calls are bold
+    - again, strong earnings report but terrible nov
+      - thomas thinks its people not willing to buy
+    - new bubble will form around performing players
+  4.  BE
+    - high demand among hyperscalers
+    - spacex boon
+    - already in rebound
+    - still buy?  maybe because future growth yet to be priced in
+  5.  PEP
+    - relative to history good value
+    - dividend
+    - balance play
+    - why down?
+      - company issues - recalls
+      - glp1 consumer habits change
+      - fundamentals still look strong
+      - share count will be reduced with buybacks
+      - 17 PE ratio
+        - tends to trade 20-30
+- jeremy lefebvre
+  - warren rip
+  - thoughts on nike
+    - why hold
+      - nike resilient
+      - most money, most athletes
+      - crocs competed - trend is fading
+      - same with lululemon, on, deckers
+      - he's down big on it
+      - thinks will do well in future
+  - bullish on meta and muse
+    - profitable by 2030
+    - thinks meta wants muse to become jarvis to iron man
+  - tom lee on concerns
+    - fed hike
+    - ai spending
+    - humans getting cut from loop
+  - tom lee on crypto
+    - thinks crypto outlook good
+
+# TIL
+- FOMC - federal open market committee
+  - 12/9
+  - rate hikes possible
+- RSI - Relative Strength Index, measure of momentum
+- POC - point of control - the price level at which the highest volume of trading occurred for a given period
