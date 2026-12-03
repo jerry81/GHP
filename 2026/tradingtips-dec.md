@@ -178,8 +178,79 @@
     - fed hike
     - ai spending
     - humans getting cut from loop
-  - tom lee on crypto
-    - thinks crypto outlook good
+  - tom lee on market
+    - thinks outlook good, 2027 20% s&p increase!
+
+# 12/3
+- stocked up
+  - nasdaq announcing changes to index 100 on 12/11
+    - nbis crwv may be removed (due to massive selloff) BEARISH
+    - if removed companies forced to sell shares
+  - 12/1 s&p closed above moving average after huge dip
+  - trump offers military help to syria
+  - stocks matching trump's first term
+    - bounce but then deeper dip then finally recovery`
+  - subpeonas issued to nvdia
+  - spy down today during day hrs, premarket popped
+    - resistance at 740
+    - next resistance 744
+    - support at 734
+  - spcx tsla probably will merger
+    - tsla 5 month highs
+  - crm reported today
+  - watching
+    - ceg, vst - power generation
+    - holding support levels after recent dips
+    - qubt - quantum - due to ant hacking news
+      - nvda install quantum computer?
+    - dkng - continuing downtrend chopping downside
+      - support at 10-12
+      - pattern - slight pop then selloff
+      - watch if it breaks around 17
+    - schw - schwab stock - viewer made call
+      - massive uptrend last few years
+      - banks down (BAC, JPM)
+      - schw may get back to 110
+- marketbeat - mark lichtenberg 3 stocks
+  - worst nov since 2008
+  - is mkt in correction
+    - definitely in correction
+    - stocks underneath indexes not performing well
+    - 52 wk low alerts
+    - "can't have bull market without participation from banks" - bkx - bank index
+  - what can we do in correction?
+    - put money to work
+    - difficult to time market
+    - look for value stocks
+      - low pe ratios
+  - cash flow even more important than earnings?
+  - 3 stocks
+    1.  eqnr - oil gas norway
+      - global diversification
+      - reports in dollars (no currency risk)
+      - 8 pe, 6 fpe - inexpensive
+      - true value stock
+      - new deal - supply gas to de
+        - de moving away from russian gas
+        - if oil & gas prices tank, stock will go with it
+      - slight miss in earnings
+      - long term investment
+      - low institutional ownership
+      - norway oil rich
+    2.  gm
+      - economy good
+      - earnings expected to grow 20% over 2 yrs
+      - 6 fpe
+      - dirt cheap
+      - working on drones too
+      - dividend - small yield < 1%
+        - raised for several quarters in a row
+        - not an income stock though
+    3. elv - health insurance
+      - health care policy advances - democrats boon
+      - huge beat in earnings
+
+    - doesn't put too much stock in earnings report (for long term), they can provide nice pops though
 
 # TIL
 - FOMC - federal open market committee
