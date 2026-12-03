@@ -251,6 +251,7 @@
       - huge beat in earnings
 
     - doesn't put too much stock in earnings report (for long term), they can provide nice pops though
+    - doesn't worry too much about analyst ratings either
 
 # TIL
 - FOMC - federal open market committee
