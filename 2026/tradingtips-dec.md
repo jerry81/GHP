@@ -253,6 +253,29 @@
     - doesn't put too much stock in earnings report (for long term), they can provide nice pops though
     - doesn't worry too much about analyst ratings either
 
+# 12/4
+- dividend talks - software stocks
+  - ddog - sell
+  - snow - strong sell
+  - crm - hold
+  - now - buy
+  - intu - buy
+  - fico - hold
+  - adp (dividend king) - hold (wait for 260ish)
+  - msft - hold
+- mkt beat under 20, 40 stocks
+  - nok - "turnaround story" despite being up ytd
+  - et - generating cash, increasing dividend
+- joseph carlson
+  - bought 20k of chilis (EAT)
+    - cheap stock
+    - earnings rising quickly
+    - 14.6 FPE
+  - on his portfolio noticed big drop for duolinguo
+  - peter lynch bought large cap along with restaurants
+- meet kevin - jensen hearings
+  -
+
 # TIL
 - FOMC - federal open market committee
   - 12/9
