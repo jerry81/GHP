@@ -1,5 +1,89 @@
 [Back](./index.md)
 
+- 12/16
+  - politics
+    - putin wants to convert arctic coal mines into underground data centers
+      - with help of USA??
+    - MD cyberattk on unemployment systems
+    - trump order: use AI for cyber defense
+    - don on zelensky - he should retire
+    - brazil, Canada, MX, form alliance to "counter" USA
+      - Brazil's Luiz Inácio Lula da Silva, Canada's Mark Carney and Mexico's Claudia Sheinbaum
+    - MN protester killed by border patrol
+    - fuel leak on hawaii coastline
+    - Germany's ​new far-right state ​premier, Ulrich Siegmund - saxony-Anhalt state premier, first ever AFD win
+    - new restrictions on quantum exports
+    - france to build 14 new nuke reactors
+    - utah vs polymarket: polymarket fighting ban with free speech clause
+  - biz
+    - tsmc adds another 100B to az plant investment
+    - lg (s korea energy company) shut down by cyberattack
+    - offices in us: half full again
+    - goog nano banana 3 - supports transparency and layers
+    - reddit using "age prediction" software automatically flagging users it thinks are under 18
+    - chip prices now affecting auto makers
+    - Anthropic has banned all Claude users from using its latest models to discover vulnerabilities in widely used cryptographic algorithms
+    - samsung acquire modexus - cooling system
+      - record 14.5B deal
+    - rivian - hands free driving and D2 autotaxi
+      - Latest trading snapshot (Dec 15, 2026): Closed at $11.61 (-2.60%), with a market cap of roughly $16.99 billion and a 52-week range of $10.28–$22.69.
+    - GOOG researchers: 13 quantum computers could crack bitcoin key in 21 secs
+    - honda new CEO: ace developer mahito shikama
+    - openrouter (api gateway for models) report openweight models account for 73% of token usage
+    - openai astra 6.3
+      - lukewarm reception for previous model, 6.2
+    - deepseek shanghai IPO - 250B valuation
+      - feb 6 2027
+    - discord releases rust-based client - lower ram and cpu usage
+    - amzn bullish?  4 legged delivery robots
+      - bearish - complaints about delivery drone noise up
+    - btc 14 months bear market - longest in history
+      - famous bulls turning
+        - robert kiyosaki (rich dad poor dad)
+        - mark cuban
+        - anthony scaramucci (former White House Communications Director, hedge funder)
+    - meta outage (fb, ig, whatsapp)
+    - AAPL CEO jon ternus: "we are not passive on AI"
+    - openAI "skydive" - control computer by talking to it
+    - goog overhaul gemini to compete better with Dots (openai) and Muse
+      - bullish: "intelligent eyewear" to compete with meta smartglasses
+    - cloudflare 8.6B AI deal signed
+    - (nonprofit) wikimedia feeling price crunch - hard to expand storage and hosting
+    - msft bearish - another msft flaw exploited in hack of gov
+      - bearish - breaks azure storage
+    - appl tx plant - production begins on mac minis
+    - canonical bring post-quantum cryptography to Ubuntu
+    - wall st. red for year (dow down ytd)
+    - banks bear market
+    - nvidia value halved
+      - nvda gives extra time to AMZN to return money
+      - jensen more affairs - with foreign nationals
+        - twn
+      - bear: made secret agreement with beijing
+    - polymarket: jensen out, lutnick out (commerce secretary) or both?
+    - duolinguo stock down 68% after AI promise - investors sue
+      - $529.05 to just $166.38 (161.30) DUOL
+  - culture
+    - frank miller gone at 69
+    - dario amondei - time mag person of year 2026
+    - testosterone levels in men rising again
+  - tech
+    - hottest nov follows the hottest oct
+    - solar wind and renewables growth beat nuke, coal and gas by 10x
+    - chatgpt detects stroke in jumbled messages from a 60 year old man
+      -  "It's possible that you're experiencing a neurological episode and it's important that you receive immediate attention."
+    - gates: cyberattacks will happen weekly
+    - shanghai fusion reactor sets record 3 hrs stability
+      - 10m C plasma
+      - company - energy singularity
+        - 能量奇点
+    - FDA approves blood test for cancer
+      - GRAIL's Galleri
+      - ticker GRAL - actually down after news
+        - (currently 87)
+    - 92% of developers now using AI
+    - Space Grade Linux Foundation  - linux for spacecraft
+
 - 12/4
   - politics
     - nsa advises migration to post-quantum cryptography
