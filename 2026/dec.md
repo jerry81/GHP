@@ -1,5 +1,32 @@
 [Back](./index.md)
 
+- 12/21
+- politics
+  - lutnick defiant in hearing
+  - senate passes sweeping AI export control laws
+  - senate tries and fails to end daylight savings
+  - us pop growth slowest in history
+- biz
+  - startup:  backlight science - uses AI to check scientific paper fraud
+  - goog gemini titanium - cybersec model
+  - appl mu 8.5B deal for memory
+  - employees feel apple vision pro is "dead product"
+  - adobe adds ai "killswitch" amidst artist backlash
+  - tiktok fined 2B by EU: addictive design
+  - anthropic offering 100m to test 10ks of biotech discoveries
+  - liz homes to attempt to appeal conviction
+  - amzn partners with zipline (drone deliveries)
+  - investors harsher on openAI
+  - byd vehicle beats prosche's record
+  - another deepmind dev quits - "we must slow AI growth now"
+  - msft joins post-quantum alliance
+  - openai GPT-Live-1.2, a new model that allows ChatGPT to "listen, speak, and see all at once" by continuously processing speech and live video from a user's camera or shared screen
+- culture
+  - Denis Villeneuve (dune director) shuns AI
+  - iraq and iran ban GTA6
+- tech
+  - dementia vax?  arrowhead pharma
+
 - 12/16
   - politics
     - putin wants to convert arctic coal mines into underground data centers
