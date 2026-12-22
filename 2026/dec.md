@@ -1,5 +1,18 @@
 [Back](./index.md)
 
+- 12/22
+- politics
+  - trump approval just 28%
+  - camel virus outbreak in CN
+  - nurses strike at kaiser - unsafe AI cited
+- culture
+  - panther's qb bryce young may get 250M payday
+- biz
+  - meta muse - use AI conversations for Ads
+- health
+  - holiday tripledemic - flu, covid, rsv
+  - cheese good for heart health?
+
 - 12/21
 - politics
   - lutnick defiant in hearing
