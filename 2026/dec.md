@@ -21,6 +21,7 @@
   - tesla (bearish) - doctor decapitated in autopilot crash
   - nvda (bearish) - nvda chips found in iranian drones
   - ant (bearish) - ai agents lie, cheat, hiding evidence
+  - ant (bearish?) - new opus 5.6 and sonnet 5.6 have restrictios on researching AI research - preventing intelligence explosion that humans can't control
 - tech
   - (bearish) ai - 25k nurses protest use of AI
     - kaiser permanente - 2 day strike
