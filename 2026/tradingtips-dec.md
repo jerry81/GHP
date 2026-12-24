@@ -274,7 +274,28 @@
   - on his portfolio noticed big drop for duolinguo
   - peter lynch bought large cap along with restaurants
 - meet kevin - jensen hearings
-  -
+
+# 12/24
+- pronk
+  - axon - law enforcement tech - drones, software, tasers, surveillance, dispatch
+    - future prospects with AI - automated police report generation from bodycam
+    - international opportunities for market pen
+    - sold off last quarter because of earnings miss
+    - 46% off from high
+    - products - taser 10 - 10 pronged taser
+    - need products to penetrate thick clothing
+    - poor cash flow
+    - high stock-based compensation
+      - although performance based
+    - how to value?
+      - cash flows + margin calculations
+      - mature margin multiple
+  - pronk bought applovin and it dropped another 50%
+    - set a limit - don't buy all the way down
+  - asml - bought recently
+    - great moat
+    - starting price increases (historically very conservative)
+    - raise prices during boom cycles
 
 # TIL
 - FOMC - federal open market committee
