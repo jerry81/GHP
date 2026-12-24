@@ -1,5 +1,36 @@
 [Back](./index.md)
 
+- 12/24
+- culture
+  - san fran: from doom loop to boom loop
+  - syndney sweeny goes full jew
+  - zelda movie trailer
+  - lance henriksen dead 86
+- politics
+  - "gov becoming black box"
+  - japan new base on iwo jima
+  - trump taco - chip ban will lead to large scale trade war
+    - china counter - restrict rare earth
+  - AI (bullish) - ny gov vetoes bill that requires automated tools to disclose identity and purpose
+  - silicon curtain law passes 331-0 unanimous vote
+    - cn threatens retaliation
+- biz
+  - solar (bullish) - robots. build solar farm - us solar power faces labor shortage
+  - spcx (bullish) - acheives double catch "holy grail of rocketry"
+    - successfully recover both stages of orbital rocket
+  - tesla (bearish) - doctor decapitated in autopilot crash
+  - nvda (bearish) - nvda chips found in iranian drones
+  - ant (bearish) - ai agents lie, cheat, hiding evidence
+- tech
+  - (bearish) ai - 25k nurses protest use of AI
+    - kaiser permanente - 2 day strike
+  - ai brain devices "mental surveilance"
+  - linux 7.4 - better performance, amd gpu support and m4 (appl) support
+
+- 12/23
+- culture
+  - clint eastwood, 98
+
 - 12/22
 - politics
   - trump approval just 28%
