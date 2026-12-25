@@ -296,6 +296,23 @@
     - great moat
     - starting price increases (historically very conservative)
     - raise prices during boom cycles
+- marketbeat
+  - 4 areas that benefit from blue congress
+  - drug development
+  - rprx (royalty pharma) - royalties agreements
+    - pharma volatile because fda rejetion drops stocks heavily
+  - cybersec
+- options with ryan
+  - news
+    - core inflation higher than expected
+    - strong economy
+      - consumer spending up
+      - investment in AI
+    - senate passes export control bill
+    - trump veto expected
+    - despite export control, markets stayed resilient
+    - oil fell
+
 
 # TIL
 - FOMC - federal open market committee

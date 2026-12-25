@@ -1,5 +1,25 @@
 [Back](./index.md)
 
+- 12/26
+- politics
+  - massive storm disrupts christmas
+  - usa threatening cuba takeover
+    - for nickel and cobalt
+  - SG brings criminal charges against megaspeed
+  - anti gov protests in israel
+  - fda weighing psyclocybin depression medicine
+    - Compass Pathways (CMPS)
+- culture
+  - NYC transit murder sprees
+  - yay, jake paul gets KO'ed again by cedric doumbe
+  - christianity becoming minority religion
+- biz
+  - altman comes out with anti-AI takover plan
+  - bearish meta dutch ban meta glasses
+  - novo nordisk bearish - ozempic linked to pancreatitis
+  - 20% of consumers using AI to shop for them
+  - Claude Code creator Boris Cherny: we're entering the software singularity
+
 - 12/24
 - culture
   - san fran: from doom loop to boom loop
