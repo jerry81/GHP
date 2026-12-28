@@ -1,5 +1,26 @@
 [Back](./index.md)
 
+12/28
+- politics
+  - life expectancy in USA all time high
+  - iran nuke activities stronger than ever
+  - chinese navy advancing in pacific
+  - cuba bracing for strike with drills
+    - miami fears retaliation
+  - canada rampant euthanization? 1 every 29 minutes
+  - ilhan omar bheing investigated
+    - immigration history
+  - CN axes 1000s of college majors to focus more on AI
+  - pope and king charles speak out against AI threat to humanity
+- culture
+  - doomsday makes another 118M but drops 68% weekend to weekend
+    - 1.54B worldwide gross so far
+- biz
+  - flock used by 40% of law enforcement agencies in USA
+  - theieves stealing memory chips worth millions
+- tech
+  - recyclable plastic from CO2
+
 - 12/26
 - politics
   - massive storm disrupts christmas
