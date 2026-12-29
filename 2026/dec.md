@@ -11,6 +11,7 @@
   - santa cruz bans filtered cigarettes
   - netherlands halts sale of meta glasses in netherlands
 - biz
+  - goog guardrails vs cyberattack
   - bitcoin/COIN bearish - coinbase hit again by hackers
   - satya not yet convinced AI improving lives
   - seagate bearish - destroys youtuber's ssd - bad press
