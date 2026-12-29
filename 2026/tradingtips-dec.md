@@ -313,6 +313,9 @@
     - despite export control, markets stayed resilient
     - oil fell
 
+# 12/28
+-
+
 
 # TIL
 - FOMC - federal open market committee

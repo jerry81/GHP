@@ -1,5 +1,27 @@
 [Back](./index.md)
 
+12/29
+- politics
+  - trump strikes cuba
+    - targetting drones
+    - and missle program
+    - cuban american celebrations in miami
+  - american flag burned in paris protests
+  - Minato Ward Council Member Kana Shindo poses in bra to get young men excited about politics
+  - santa cruz bans filtered cigarettes
+  - netherlands halts sale of meta glasses in netherlands
+- biz
+  - bitcoin/COIN bearish - coinbase hit again by hackers
+  - satya not yet convinced AI improving lives
+  - seagate bearish - destroys youtuber's ssd - bad press
+- culture
+  - doing nothing is good for you
+  - willie nelson, 93: "stress is biggest killer on the planet"
+- tech
+  - weight loss drugs anti aging?
+  - with codex code - you can preview ios apps without a mac!
+    - still need xcode to build and ship
+
 12/28
 - politics
   - life expectancy in USA all time high
