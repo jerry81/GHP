@@ -323,3 +323,8 @@
   - rate hikes possible
 - RSI - Relative Strength Index, measure of momentum
 - POC - point of control - the price level at which the highest volume of trading occurred for a given period
+- Fed - 美联储
+- us treasury - 美国财政部
+- mint 美国铸币局 (zhu4 bi4 ju2)
+- fannie mae - 房利美
+- freddie mac - 房地美
