@@ -1,5 +1,38 @@
 [Back](./index.md)
 
+12/30
+- politics
+  - cuba drones sold on amzn
+  - just 27% approve of bombing
+    - dems angry, want evidence of threat
+    - worldwide protests - solidarity with havnana
+    - iran: "do not fear 'weak' america"
+    - castro: kill me if usa tries to take me
+    - taiwan unsettled
+    - beijing statement: "arbitrary use of force", furious
+  - netanyahu refuses leaving PM residence - says home has security issues
+  - Hawaii big island fires
+  - five tech ceos summoned to testify on AI safety
+    - zuck, altman, musk, sundar, dario
+- biz
+  - CN banks increase cybersec spending in 2027 due to hacking fears
+  - truth social running out of cash
+  - SBUX (bullish) - plans new afternoon food to boost sales
+    - pizza and new sandwiches
+  - mozilla FF usa share, just 3%, eu 5% - eu requires browser choice to be competitive market
+    - moz/ff are not publically traded, non-profit
+- tech
+  - appl m4 max - linux project triples battery life
+    - Aurora silicon project
+  - BCI - moving forward
+    - Neuralink
+    - Sabi - sensor-laden hat to translate internal thoughts to text prompts for AI chatbots
+    - Synaptrix labs
+    - wearable tech not as good as implanted hardware - weaker signals
+- culture
+  - serial killer fears in NYC
+    - fourth victim found near nightclubs
+
 12/29
 - politics
   - trump strikes cuba
