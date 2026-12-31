@@ -1,5 +1,21 @@
 [Back](./index.md)
 
+12/31
+- politics
+  - pentagon warning - china gearing up for taiwan
+  - trump had dream of cuban casino empire
+  - new epstein report mentions bill clinton
+- biz
+  - banks fending off cyber attacks
+  - trump media stock down 86%
+  - magazine says debt crisis is here
+  - restaurant bankruptcies all time high
+  - weightloss drugs economic boom
+  - CN third largest bitcoin miner in world, but china to ban
+  - new spacex project - lunarlink - satellite network around moon
+- culture
+  - artificial: the spiritual successor to social network
+
 12/30
 - politics
   - cuba drones sold on amzn
