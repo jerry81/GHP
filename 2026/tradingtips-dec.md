@@ -313,9 +313,24 @@
     - despite export control, markets stayed resilient
     - oil fell
 
-# 12/28
--
-
+# 12/30
+- dividendtalks
+  - NVDA
+    - analysts keep reducing eps forecasts
+  - MSFT
+    - EPS up, but free cash flow down
+    - analysts increasing EPS
+  - NOW
+    - operations expenses down
+    - cash flow up
+    - earnings per share up
+  - ranking
+    6.  msft
+    5.  avgo
+    4.  now
+    3.  nvda
+    2.  booking
+    1. uber
 
 # TIL
 - FOMC - federal open market committee
